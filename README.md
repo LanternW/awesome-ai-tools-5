@@ -34,6 +34,7 @@ Awesome AI Tools of the Future
 ### Video
 - [Runway](https://runwayml.com)
 - [HeyGen](https://www.heygen.com)
+- [SpokesX](https://www.spokesx.com) - Brand-scoped AI spokesperson and short-form marketing video workspace with reusable AI actors, credit-based billing, and 10 free no-login browser video tools.
 - [Pika](https://www.pika.art)
 - [VEED.IO](https://www.veed.io)
 - [videos.social](https://videos.social/?utm_source=lvwzhen-awesome-ai-tools&utm_medium=directory&utm_campaign=listing-wave-d)
