@@ -39,6 +39,7 @@ Awesome AI Tools of the Future
 - [videos.social](https://videos.social/?utm_source=lvwzhen-awesome-ai-tools&utm_medium=directory&utm_campaign=listing-wave-d)
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - Local-first TypeScript CLI and MCP toolkit for coding-agent-driven video composition, editing, generation, and assembly from editable plan.json timelines.
 - [LiveFaceSwap Desktop](https://livefaceswap.ai/desktop)
+- [SpokesX](https://www.spokesx.com) - Multi-brand AI spokesperson and marketing video studio with reusable digital actors, prompt and talking-head modes, pre-generation credit quotes, and 14 free browser-local video & audio production tools.
 
 ### Code
 - [Aident Loadout](https://aident.ai) - Remote MCP that connects coding agents to 400+ Skills through one setup (Vault + Audit).
